@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="buttonid">submit it</button>
+    <h1 id="paaji">0</h1>
+    
+</body>
+<script>
+    let count=0;
+    const hd=document.getElementById("paaji");
+    const btn=document.getElementById("buttonid");
+    //console.log(btn);
+    btn.addEventListener("click",function(){
+        count++;
+        hd.innerText=count;
+    });
+</script>
+</html>
